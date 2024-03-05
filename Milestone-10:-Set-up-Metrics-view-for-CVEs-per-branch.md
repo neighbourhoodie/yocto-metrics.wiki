@@ -63,4 +63,4 @@ open ./patch-status/index-full.html
 
 ```
 
-Note: If the `index.html` throws CORS error you can run the file through VSCode's Live Server.
+Note: If the `index-full.html` throws CORS error you can run the file through VSCode's Live Server.
