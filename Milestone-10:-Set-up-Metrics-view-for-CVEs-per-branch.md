@@ -46,7 +46,7 @@ Next you'll need to generate CVE chart data by running the following. Again plea
 
 #### CVE report data
 
-The following is for generating CVE report data. Note that CVE data needs to be generated for each branch. The following is an example showing data generated for the `master` branch. You will need to run this for every branch you need CVE data for. Replace `master` for other relevant branch names and `1709622082` for respective json file name. The branch names and data are listed [here](https://git.yoctoproject.org/yocto-metrics/tree/cve-check). 
+The following is for generating CVE report data. **Note that CVE data needs to be generated for each branch.** The following is an example showing data generated for the `master` branch. You will need to run this for every branch you need CVE data for. Replace `master` for other relevant branch names and `1709622082` for respective json file name. The branch names and data are listed [here](https://git.yoctoproject.org/yocto-metrics/tree/cve-check). 
 ```bash
 ./scripts/cve-report.py "YOUR_LOCAL_PATH/yocto-metrics/cve-check/master/1709622082.json" > "YOUR_LOCAL_PATH/yocto-metrics/patch-status/cve-status-master.txt"
 ```
