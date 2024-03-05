@@ -41,7 +41,7 @@ Make sure to add your local path to the `yocto-metrics` repo.
 Next you'll need to generate CVE chart data by running the following. Again please note to add your local path to the `yocto-metrics` repo.
 
 ```bash
- ./scripts/cve-generate-chartdata --json "YOUR_LOCAL_PATH/yocto-metrics/cve-count-byday.json" --resultsdir "YOUR_LOCAL_PATH/yocto-metrics/cve-check/"
+./scripts/cve-generate-chartdata --json "YOUR_LOCAL_PATH/yocto-metrics/cve-count-byday.json" --resultsdir "YOUR_LOCAL_PATH/yocto-metrics/cve-check/"
 ```
 
 #### CVE report data
