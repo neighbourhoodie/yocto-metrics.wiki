@@ -48,7 +48,7 @@ Once the chart data is created you can run the chart html files in the `yocto-me
 cd yocto-metrics
 
 # open the chart html file in your browser
-open ./patch-status/index.html
+open ./patch-status/index-full.html
 
 ```
 
