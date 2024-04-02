@@ -2,7 +2,24 @@ Welcome to the yocto-metrics wiki!
 
 Documentation on contributing to yocto: https://docs.yoctoproject.org/contributor-guide/submit-changes.html
 
-## Add description and creating patch for your commits
+The following **namespaces** have push access to the `yocto-metrics` and `yocto-autobuilder-helper` repo:
+* contrib/albaherrerias/*
+* contrib/ninette/*
+* contrib/jacobabrandner/*
+
+## Pushing commit to remote repo
+Go to the relevant local repository and push your commit in the following format:
+```bash
+git git@push.yoctoproject.org:REPO_NAME LOCAL_BRANCH:NAMESPACE/BRANCH_NAME
+```
+So for `yocto-metrics` for example, the command will be like this:
+
+```bash
+git git@push.yoctoproject.org:yocto-metrics patch-status-improvements-contrib:contrib/ninette/patch-status-improvements-contrib
+```
+
+
+## WIP: Add description and creating patch for your commits
 
 1. git branch --edit-description
 2. git format-patch --cover-letter --cover-from-description=auto 9c2a03d4
