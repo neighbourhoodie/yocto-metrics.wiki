@@ -10,12 +10,12 @@ The following **namespaces** have push access to the `yocto-metrics` and `yocto-
 ## Pushing commit to remote repo
 Go to the relevant local repository and push your commit in the following format:
 ```bash
-git git@push.yoctoproject.org:REPO_NAME LOCAL_BRANCH:NAMESPACE/BRANCH_NAME
+git push git@push.yoctoproject.org:REPO_NAME LOCAL_BRANCH:NAMESPACE/BRANCH_NAME
 ```
 So for `yocto-metrics` for example, the command will be like this:
 
 ```bash
-git git@push.yoctoproject.org:yocto-metrics patch-status-improvements-contrib:contrib/ninette/patch-status-improvements-contrib
+git push git@push.yoctoproject.org:yocto-metrics patch-status-improvements-contrib:contrib/ninette/patch-status-improvements-contrib
 ```
 
 ## Create and share Pull request
