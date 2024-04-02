@@ -1,6 +1,6 @@
 Welcome to the yocto-metrics wiki!
 
-Documentation on contributing to yocto: https://docs.yoctoproject.org/contributor-guide/submit-changes.html
+Documentation on contributing to yocto: https://docs.yoctoproject.org/contributor-guide/submit-changes.html#using-scripts-to-push-a-change-upstream-and-request-a-pull
 
 The following **namespaces** have push access to the `yocto-metrics` and `yocto-autobuilder-helper` repo:
 * contrib/albaherrerias/*
@@ -12,13 +12,26 @@ Go to the relevant local repository and push your commit in the following format
 ```bash
 git push git@push.yoctoproject.org:REPO_NAME LOCAL_BRANCH:NAMESPACE/BRANCH_NAME
 ```
-So for `yocto-metrics` for example, the command will be like this:
+For `yocto-metrics` for example, the command will be like this:
 
 ```bash
 git push git@push.yoctoproject.org:yocto-metrics patch-status-improvements-contrib:contrib/ninette/patch-status-improvements-contrib
 ```
 
 ## Create and share Pull request
+
+After committing changes to the remote repo, you can create Pull request patch files with the following:
+
+```bash
+LOCAL_PATH/poky/scripts/create-pull-request -u REMOTE_REPO -s "PR_TITLE"
+```
+
+For example for `yocto-metrics` it will be like this:
+```bash
+~/poky/scripts/create-pull-request -u https://git.yoctoproject.org/yocto-metrics/ -s "M10: Metrics view"
+```
+
+The patch files can be emailed to yocto team through their mailing list or internally through NH sales team.
 
 ## WIP: Add description and creating patch for your commits
 
