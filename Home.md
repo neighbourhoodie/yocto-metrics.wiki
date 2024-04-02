@@ -18,6 +18,7 @@ So for `yocto-metrics` for example, the command will be like this:
 git git@push.yoctoproject.org:yocto-metrics patch-status-improvements-contrib:contrib/ninette/patch-status-improvements-contrib
 ```
 
+## Create and share Pull request
 
 ## WIP: Add description and creating patch for your commits
 
