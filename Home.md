@@ -11,8 +11,6 @@ Welcome to the yocto-metrics wiki!
 - [ ] `git send-email --cover-letter --cover-from-description=auto --to yocto@lists.yoctoproject.org -M <COMMIT>`
 
 
-git send-email --cover-letter --cover-from-description=auto --to jacoba@neighbourhood.ie -M cve-status
-
 ---
 ### For larger patch series it is preferable to send a pull request that not only includes the patch but also a pointer to a branch that can be pulled from.
 
