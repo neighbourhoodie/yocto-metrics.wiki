@@ -52,7 +52,7 @@ The following is for generating CVE report data. **Note that CVE data needs to b
 The branch names and data are listed [here](https://git.yoctoproject.org/yocto-metrics/tree/cve-check).
 
 ```bash
-./scripts/cve-report.py "YOUR_LOCAL_PATH/yocto-metrics/cve-check/master/1709622082.json" > "YOUR_LOCAL_PATH/yocto-metrics/patch-status/cve-status-master.json"
+./scripts/cve-report.py "YOUR_LOCAL_PATH/yocto-metrics/cve-check/master/<TIMESTAMP>.json" > "YOUR_LOCAL_PATH/yocto-metrics/patch-status/cve-status-master.json"
 ```
 
 For Jacoba it is
@@ -71,8 +71,8 @@ Once the chart data is created you can run the chart html files in the `yocto-me
 cd yocto-metrics
 
 # open the chart html file in your browser
-open ./patch-status/index-full.html
+open ./patch-status/index.html
 
 ```
 
-Note: If the `index-full.html` throws CORS error you can run the file through VSCode's Live Server.
+Note: If the `index.html` throws CORS error you can run the file through VSCode's Live Server.
