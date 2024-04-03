@@ -1,5 +1,21 @@
 Welcome to the yocto-metrics wiki!
 
+## WIP: Contributing through mailing lists
+:mega: Please read this for creating a CVE patch:
+[See Yocot Contributing guides](https://docs.yoctoproject.org/dev/contributor-guide/submit-changes.html#contributing-changes-to-a-component)
+
+
+- [ ] `git branch --edit-description`
+// better use a branchname here but this didn't work
+- [ ] `git format-patch --cover-letter --cover-from-description=auto <COMMIT>` 
+- [ ] `git send-email --cover-letter --cover-from-description=auto --to yocto@lists.yoctoproject.org -M <COMMIT>`
+
+
+git send-email --cover-letter --cover-from-description=auto --to jacoba@neighbourhood.ie -M cve-status
+
+---
+### For larger patch series it is preferable to send a pull request that not only includes the patch but also a pointer to a branch that can be pulled from.
+
 Documentation on contributing to yocto: https://docs.yoctoproject.org/contributor-guide/submit-changes.html#using-scripts-to-push-a-change-upstream-and-request-a-pull
 
 The following **namespaces** have push access to the `yocto-metrics` and `yocto-autobuilder-helper` repo:
@@ -33,11 +49,3 @@ For example for `yocto-metrics` it will be like this:
 
 The patch files can be emailed to yocto team through their mailing list or internally through NH sales team.
 
-## WIP: Add description and creating patch for your commits
-
-1. git branch --edit-description
-2. git format-patch --cover-letter --cover-from-description=auto 9c2a03d4
-3. git send-email --cover-letter --cover-from-description=auto --to yocto@lists.yoctoproject.org -M 9c2a03d4
-
-
-git send-email --cover-letter --cover-from-description=auto --to jacoba@neighbourhood.ie -M cve-status
