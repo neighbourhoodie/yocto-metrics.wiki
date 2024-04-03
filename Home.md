@@ -1,6 +1,6 @@
 Welcome to the yocto-metrics wiki!
 
-## WIP: Contributing through mailing lists
+## CVE patch: Contributing through mailing lists
 :mega: Please read this for creating a CVE patch:
 [See Yocot Contributing guides](https://docs.yoctoproject.org/dev/contributor-guide/submit-changes.html#contributing-changes-to-a-component)
 
