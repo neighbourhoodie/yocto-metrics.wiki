@@ -10,7 +10,7 @@ Welcome to the yocto-metrics wiki!
 - [ ] `git format-patch --cover-letter --cover-from-description=auto <COMMIT>` 
 - [ ] `git send-email --cover-letter --cover-from-description=auto --to yocto@lists.yoctoproject.org -M <COMMIT>`
 
-** Note: For git email configurations, please use your `thehoodiefirm.com` email for `smtpuser` and create [gmail app password](https://support.google.com/accounts/answer/185833?hl=en) for `smtppass`
+** Note: For git email configurations, please use your `thehoodiefirm.com` email for `smtpuser` and create [gmail app password](https://support.google.com/accounts/answer/185833?hl=en) for `smtppass`. Remove all spaces for the generated app password.
 
 ---
 ### For larger patch series it is preferable to send a pull request that not only includes the patch but also a pointer to a branch that can be pulled from.
