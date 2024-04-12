@@ -8,6 +8,7 @@ Welcome to the yocto-metrics wiki!
 - [ ] `git branch --edit-description`
 // better use a branchname here but this didn't work
 - [ ] `git format-patch --cover-letter --cover-from-description=auto <COMMIT>` 
+
 _you can add `-s` tag if you did not add sign-off when committing. For yocto project we need to add sign-off_
 - [ ] `git send-email --cover-letter --cover-from-description=auto --to MAILING_LIST_EMAIL --reply-to engineering@neighbourhood.ie -M <COMMIT>`
 
