@@ -12,6 +12,8 @@ Welcome to the yocto-metrics wiki!
 _you can add `-s` tag after format-patch if you did not add sign-off when making the commits. For yocto project we need to add sign-off_
 - [ ] `git send-email --to MAILING_LIST_EMAIL --reply-to engineering@neighbourhood.ie *.patch`
 
+_instead of *.patch you can specify pact file names_
+
 ** Note: For git email configurations, please use your `thehoodiefirm.com` email for `smtpuser` and create [gmail app password](https://support.google.com/accounts/answer/185833?hl=en) for `smtppass`. Remove all spaces for the generated app password.
 
 ---
