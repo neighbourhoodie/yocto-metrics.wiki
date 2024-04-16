@@ -57,10 +57,10 @@ The branch names and data are listed [here](https://git.yoctoproject.org/yocto-m
 
 For Jacoba it is
 ```sh
-./scripts/cve-report.py "../yocto-metrics/cve-check/master/1709622082.json" > "../yocto-metrics/patch-status/cve-status-master.json"
-./scripts/cve-report.py "../yocto-metrics/cve-check/dunfell/1709619021.json" > "../yocto-metrics/patch-status/cve-status-dunfell.json"
-./scripts/cve-report.py "../yocto-metrics/cve-check/kirkstone/1709619448.json" > "../yocto-metrics/patch-status/cve-status-kirkstone.json"
-./scripts/cve-report.py "../yocto-metrics/cve-check/nanbield/1709620787.json" > "../yocto-metrics/patch-status/cve-status-nanbield.json"
+./scripts/cve-report.py "../yocto-metrics/cve-check/master/1709622082.json" > "../yocto-metrics/patch-status/cve-status-master.txt"
+./scripts/cve-report.py "../yocto-metrics/cve-check/dunfell/1712037647.json" > "../yocto-metrics/patch-status/cve-status-dunfell.txt"
+./scripts/cve-report.py "../yocto-metrics/cve-check/kirkstone/1712038549.json" > "../yocto-metrics/patch-status/cve-status-kirkstone.txt"
+./scripts/cve-report.py "../yocto-metrics/cve-check/nanbield/1712040349.json" > "../yocto-metrics/patch-status/cve-status-nanbield.txt"
 ```
 
 ### View chart
