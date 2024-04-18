@@ -4,6 +4,10 @@ Welcome to the yocto-metrics wiki!
 :mega: Please read this for creating a CVE patch:
 [See Yocot Contributing guides](https://docs.yoctoproject.org/dev/contributor-guide/submit-changes.html#contributing-changes-to-a-component)
 
+### Creating patches and sending them
+
+- [ ] `git commit -s` 
+The -s option of git commit adds a “Signed-off-by:” line to your commit message. 
 
 - [ ] `git branch --edit-description`
 // better use a branchname here but this didn't work
@@ -15,6 +19,14 @@ _you can add `-s` tag after format-patch if you did not add sign-off when making
 _instead of *.patch you can specify patch file names_
 
 ** Note: For git email configurations, please use your `thehoodiefirm.com` email for `smtpuser` and create [gmail app password](https://support.google.com/accounts/answer/185833?hl=en) for `smtppass`. Remove all spaces for the generated app password.
+
+### Responding to change requests
+
+- [ ] `git commit -s`: Commit the new changes to the code
+- [ ] `git format-patch -v2 -1 COMMIT_NUMBER`: Add commit number which contains the new changes. If there are multiple commits, remove the `-1`. This will create patch files for all the commits ahead of the mentioned number. Also note `v2` indicates the number of versions or iterations of your changes. In this example it is the second version, you can change the number accordingly.
+- [ ] `git send-email --to MAILING_LIST_EMAIL --in-reply-to MESSAGE_ID --reply-to engineering@neighbourhood.ie *.patch`
+The message ID in Gmail can be found by clicking on the specific email you want to reply to and clicking on 'Show original'.
+
 
 ---
 ### For larger patch series it is preferable to send a pull request that not only includes the patch but also a pointer to a branch that can be pulled from.
