@@ -26,7 +26,7 @@ Instead of *.patch you can specify patch file names. For --to and --cc options, 
 - [ ] `git format-patch -v2 -1 COMMIT_NUMBER`: Add commit number which contains the new changes. If there are multiple commits, remove the `-1`. This will create patch files for all the commits ahead of the mentioned number. Also note `v2` indicates the number of versions or iterations of your changes. In this example it is the second version, you can change the number accordingly.
 - [ ] `git send-email --to MAILING_LIST_EMAIL --in-reply-to MESSAGE_ID --reply-to engineering@neighbourhood.ie *.patch`
 The message ID in Gmail can be found by clicking on the specific email you want to reply to and clicking on 'Show original'.
-
+Make sure to add anyone (by --cc or --to) who may have commented on the patch from the mailing list to keep them in the loop. 
 
 ---
 ### For larger patch series it is preferable to send a pull request that not only includes the patch but also a pointer to a branch that can be pulled from.
