@@ -16,9 +16,9 @@ The -s option of git commit adds a “Signed-off-by:” line to your commit mess
 _you can add `-s` tag after format-patch if you did not add sign-off when making the commits. For yocto project we need to add sign-off_
 - [ ] `git send-email --to MAILING_LIST_EMAIL --reply-to engineering@neighbourhood.ie *.patch`
 
-_instead of *.patch you can specify patch file names_
+Instead of *.patch you can specify patch file names. For --to and --cc options, repeat for each user you want on the to/cc list. 
 
-** Note: For git email configurations, please use your `thehoodiefirm.com` email for `smtpuser` and create [gmail app password](https://support.google.com/accounts/answer/185833?hl=en) for `smtppass`. Remove all spaces for the generated app password.
+**Note:** For git email configurations, please use your `thehoodiefirm.com` email for `smtpuser` and create [gmail app password](https://support.google.com/accounts/answer/185833?hl=en) for `smtppass`. Remove all spaces for the generated app password.
 
 ### Responding to change requests
 
