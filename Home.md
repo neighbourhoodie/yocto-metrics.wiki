@@ -2,7 +2,7 @@ Welcome to the yocto-metrics wiki!
 
 ## CVE patch: Contributing through mailing lists
 :mega: Please read this for creating a CVE patch:
-[See Yocot Contributing guides](https://docs.yoctoproject.org/dev/contributor-guide/submit-changes.html#contributing-changes-to-a-component)
+[See Yocto Contributing guides](https://docs.yoctoproject.org/dev/contributor-guide/submit-changes.html#contributing-changes-to-a-component)
 
 ### Creating patches and sending them
 
