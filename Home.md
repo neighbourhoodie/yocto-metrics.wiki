@@ -19,6 +19,7 @@ _you can add `-s` tag after format-patch if you did not add sign-off when making
 Instead of *.patch you can specify patch file names. For --to and --cc options, repeat for each user you want on the to/cc list. 
 
 **Note:** For git email configurations, please use your `thehoodiefirm.com` email for `smtpuser` and create [gmail app password](https://support.google.com/accounts/answer/185833?hl=en) for `smtppass`. Remove all spaces for the generated app password.
+Yocto guideline on email setup is [here](https://docs.yoctoproject.org/dev/contributor-guide/submit-changes.html#setting-up-git-to-send-email).
 
 ### Responding to change requests
 
