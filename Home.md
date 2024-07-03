@@ -11,7 +11,7 @@ The -s option of git commit adds a “Signed-off-by:” line to your commit mess
 
 - [ ] `git branch --edit-description`
 // better use a branchname here but this didn't work
-- [ ] `git format-patch --cover-letter --cover-from-description=auto <COMMIT>` 
+- [ ] `git format-patch --subject-prefix='master][PATCH' --cover-letter --cover-from-description=auto <COMMIT>` 
 
 _you can add `-s` tag after format-patch if you did not add sign-off when making the commits. For yocto project we need to add sign-off_
 - [ ] `git send-email --to MAILING_LIST_EMAIL --cc engineering@neighbourhood.ie --reply-to engineering@neighbourhood.ie *.patch`
