@@ -146,3 +146,99 @@ open ./patch-status/index.html
 ```
 
 Note: If the `index.html` throws CORS error you can run the file through VSCode's Live Server.
+
+## Sending patches to Yocto that are not CVE work
+
+### Prerequisites:
+#### Find the mailing list
+
+There are several methods to search the correct one, make good use of google, also this guide has some emails https://docs.yoctoproject.org/contributor-guide/submit-changes.html. In our past experiences:
+- `yocto-autobuilder-helper` was sent to `yocto-patches@lists.yoctoproject.org` (we discovered the prefix `[yocto-autobuilder-helper]` was being used there https://lists.yoctoproject.org/g/yocto-patches/messages)
+- `openembedded-core` was sent to `openembedded-core@lists.openembedded.org`. https://www.openembedded.org/wiki/Mailing_lists https://lists.openembedded.org/g/openembedded-core/messages
+
+#### Subscribe to the mailing list with the email address you will send the patches from (otherwise it won't allow you)
+
+You can do it in their front-end, like I did. Go to the website (you need to find the correct one, but should look like this one `https://lists.yoctoproject.org`), create a user, log in, press the big button to subscribe.
+
+They describe a way to subscribe via email that I have not tried, but I guess should be easy to do.
+
+#### Sign the commits
+
+This is important. Each commit should be signed. This can be done like `git commit -s` or something along those lines, as described in https://docs.yoctoproject.org/contributor-guide/submit-changes.html
+
+In the body of each commit there should be a line similar to this: `Signed-off-by: Alex Feyerke <alex@neighbourhood.ie>`
+
+#### Configure your git to be able to send emails
+
+Follow the guide to do so https://docs.yoctoproject.org/dev/contributor-guide/submit-changes.html#set-up-git 
+
+For example, when I `cat .gitconfig`, I have the following section:
+```sh
+[sendemail]
+	smtpserver = smtp.gmail.com
+	smtpserverport = 587
+	smtpencryption = tls
+	smtpuser = alba@thehoodiefirm.com
+	smtppass = <PASSWORD>
+```
+I don't recall where I got the `<PASSWORD>` but I'm guessing I followed the guide. I can tell you is not the password I use to login into my email, it's just a random string.
+
+I remember I had problems setting the `neighbourhood.ie` address so I recommend you do `thehoodiefirm`
+
+### The actual steps
+
+#### 1. Edit the description of the branch
+
+We did it but I'm unsure if this is shown in their end, to be honest. But this is explained in the guide so we did it.
+
+`cd` into the project and place yourself in the correct branch
+```sh
+git branch --edit-description
+```
+This will open a file where you briefly describe the content of the work done, a line or two are enough.
+
+#### 2. Create the patches and cover letter
+
+This will create a cover letter patch and a patch file for each commit. 
+
+So, for example, the following command on a branch that has 4 commits more than the `main` branch
+```sh
+# in our case we replaced <BRANCH> with `main`
+git format-patch <BRANCH> --subject-prefix='yocto-autobuilder-helper][PATCH' --cover-letter --cover-from-description=auto
+```
+
+Produce the following:
+```
+0000-cover-letter.patch
+0001-dashboard-update-to-unify-styles-with-CVE-Patch-Metr.patch
+0002-dashboard-bugzilla-update-to-unify-styles-with-CVE-P.patch
+0003-dashboard-bugtriage-update-to-unify-styles-with-CVE-.patch
+0004-abint-update-to-unify-styles-with-CVE-Patch-Metrics-.patch
+```
+
+The `--subject-prefix=` option should be modified to match the mailing list you want to send the patches to. Some require prefixes, some don't. I recommend you to see what their messages look like and search for the specific part of the project you're sending patches to. Based in our past experience:
+- In `yocto-autobuilder-helper` we used `--subject-prefix='yocto-autobuilder-helper][PATCH'` 
+- In `openembedded-core` we used `--subject-prefix='[PATCH]'` 
+
+#### 3. Modify the cover letter
+
+On the body of the cover letter, place a longer description of all the changes introduced.
+
+#### 4. Send the emails
+
+It will send an email for each patch file. We decided to list the patch files but you can replace for a shorter `*.patch`:
+
+```sh
+git send-email --to <MAILING-LIST> --cc engineering@neighbourhood.ie --reply-to engineering@neighbourhood.ie 0000-cover-letter.patch 0001-dashboard-update-to-unify-styles-with-CVE-Patch-Metr.patch 0002-dashboard-bugzilla-update-to-unify-styles-with-CVE-P.patch 0003-dashboard-bugtriage-update-to-unify-styles-with-CVE-.patch 0004-abint-update-to-unify-styles-with-CVE-Patch-Metrics-.patch
+```
+
+It asked us the following, just press enter.
+```
+Which 8bit encoding should I declare [UTF-8]?
+```
+
+It will ask you confirmation for each email.
+
+At the end, you can verify that the emails went through if you go to the front-end mailing list websites, like https://lists.openembedded.org/g/openembedded-core/messages. It might take a few minutes to show up, so don't be like me and be patience. It should also show you in your gmail inbox as it has been sent to `engineering@neighbourhood.ie`. Check your `All mail` and `Spam` folders because sometimes they land there.
+
+Voilà 🎊 
